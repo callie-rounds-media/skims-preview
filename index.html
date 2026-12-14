@@ -118,6 +118,14 @@
   #film .split{grid-template-columns:.8fr 1.2fr;align-items:center}
   .video{position:relative;aspect-ratio:16/9;background:#000;overflow:hidden}
   .video video{position:absolute;inset:0;width:100%;height:100%;border:0;object-fit:cover;background:#000}
+  .ptiles{display:grid;grid-template-columns:repeat(7,1fr);gap:14px;margin-top:40px}
+  .pt{color:inherit;text-decoration:none;display:block}
+  .pt img{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:10px;display:block;transition:transform .3s}
+  .pt:hover img{transform:translateY(-3px)}
+  .pt .pb{display:block;margin-top:12px;font-size:10px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--clay)}
+  .pt b{display:block;font-family:"Barlow Condensed",Inter,sans-serif;font-weight:500;font-size:clamp(26px,2.4vw,38px);line-height:1.05;font-variant-numeric:tabular-nums}
+  .pt .pn{display:block;font-size:12px;color:var(--mute)}
+  @media(max-width:900px){.ptiles{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:38%;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px;margin-right:-24px;padding-right:24px}.pt{scroll-snap-align:start}}
   .vcap{margin-top:14px;font-size:10.5px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--mute)}
 
   /* rates */
@@ -292,9 +300,19 @@
       <p class="line r d2">I work with a team of filmmakers and aerial camera flyers, and a network of athletes and creators, so you get a produced film as well as my audience. When The North Face x SKIMS came out, it felt like it was made for the kind of days I already live, so I'd love to bring this approach to SKIMS.</p>
     </div>
     <div class="r d2">
-      <div class="video"><video src="video/jordan.mp4" poster="video/jordan-poster.jpg" controls playsinline preload="metadata" controlslist="nodownload" title="Past work for the Tourism Board of Jordan"></video></div>
-      <p class="vcap">Past work for the Tourism Board of Jordan</p>
+      <div class="video"><video src="video/insta360-x5.mp4" poster="video/insta360-x5-poster.jpg" controls playsinline preload="metadata" controlslist="nodownload" title="Insta360 X5 global launch"></video></div>
+      <p class="vcap">Featured creator, Insta360 X5 global launch</p>
     </div>
+  </div>
+</section>
+
+
+<!-- 04b brand proof -->
+<section class="slide" id="proof">
+  <div class="inner">
+    <div class="eyebrow r">Past brand work</div>
+    <h2 class="r d1">Over 10 million views <span class="it">for DJI alone.</span></h2>
+    <div class="ptiles r d2"><a class="pt" href="https://www.instagram.com/reel/DY2DdquhTQr/" target="_blank" rel="noopener"><img src="img/proof/fanatics.jpg" alt="Fanatics Collect: Everest skydive" loading="lazy"><span class="pb">Fanatics Collect</span><b>2.47M</b><span class="pn">Everest skydive</span></a><a class="pt" href="https://www.instagram.com/reel/DYQCYeyBk_n/" target="_blank" rel="noopener"><img src="img/proof/nano-review.jpg" alt="DJI Osmo Nano: The review" loading="lazy"><span class="pb">DJI Osmo Nano</span><b>2.22M</b><span class="pn">The review</span></a><a class="pt" href="https://www.instagram.com/reel/Da71or-R6tS/" target="_blank" rel="noopener"><img src="img/proof/balloon.jpg" alt="DJI Osmo 360: Hot air balloon" loading="lazy"><span class="pb">DJI Osmo 360</span><b>2.04M</b><span class="pn">Hot air balloon</span></a><a class="pt" href="https://www.instagram.com/reel/DWip4RugQOh/" target="_blank" rel="noopener"><img src="img/proof/dunes.jpg" alt="DJI Osmo Nano: Into the dunes" loading="lazy"><span class="pb">DJI Osmo Nano</span><b>1.78M</b><span class="pn">Into the dunes</span></a><a class="pt" href="https://www.instagram.com/reel/DW9r57DEdpt/" target="_blank" rel="noopener"><img src="img/proof/motorbike.jpg" alt="DJI Osmo Nano: Sunset ride" loading="lazy"><span class="pb">DJI Osmo Nano</span><b>1.72M</b><span class="pn">Sunset ride</span></a><a class="pt" href="https://www.instagram.com/reel/DbLmXvlRmc3/" target="_blank" rel="noopener"><img src="img/proof/helijump.jpg" alt="DJI Osmo 360: Helicopter jump" loading="lazy"><span class="pb">DJI Osmo 360</span><b>1.06M</b><span class="pn">Helicopter jump</span></a><a class="pt" href="https://www.instagram.com/reel/DZtYmTTt-Zl/" target="_blank" rel="noopener"><img src="img/proof/paratrike.jpg" alt="DJI Osmo 360: Para trike" loading="lazy"><span class="pb">DJI Osmo 360</span><b>866K</b><span class="pn">Para trike</span></a></div>
   </div>
 </section>
 
