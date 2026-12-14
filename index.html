@@ -114,7 +114,7 @@
   .real{position:relative;overflow:hidden;aspect-ratio:4/5;margin-left:auto;width:100%;max-width:420px;background:var(--alt)}
   .real img{width:100%;height:100%;object-fit:cover;object-position:50% 40%;transform:scale(1.08);transition:transform 1.8s cubic-bezier(.2,.7,.2,1)}
   .in .real img{transform:scale(1)}
-  #film{background:var(--alt)}
+  #film,#work{background:var(--alt)}
   #film .split{grid-template-columns:.8fr 1.2fr;align-items:center}
   .video{position:relative;aspect-ratio:16/9;background:#000;overflow:hidden}
   .video video{position:absolute;inset:0;width:100%;height:100%;border:0;object-fit:cover;background:#000}
@@ -126,6 +126,20 @@
   .pt b{display:block;font-family:"Barlow Condensed",Inter,sans-serif;font-weight:500;font-size:clamp(26px,2.4vw,38px);line-height:1.05;font-variant-numeric:tabular-nums}
   .pt .pn{display:block;font-size:12px;color:var(--mute)}
   @media(max-width:900px){.ptiles{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:38%;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px;margin-right:-24px;padding-right:24px}.pt{scroll-snap-align:start}}
+  .reel{display:grid;grid-template-columns:1fr 120px auto;align-items:center;gap:28px;margin-top:8px}
+  .rlist{list-style:none;position:relative;min-height:220px}
+  .rlist li{position:absolute;inset:auto 0 auto 0;top:50%;transform:translateY(calc(-50% + 14px));opacity:0;transition:opacity .5s,transform .5s;pointer-events:none;text-align:right}
+  .rlist li.on{opacity:1;transform:translateY(-50%);pointer-events:auto}
+  .rlist .pin{color:var(--clay);display:inline-flex;margin-right:8px;vertical-align:.12em}.rlist .pin svg{width:.55em;height:.55em}
+  .rlist b{font-family:"Barlow Condensed",Inter,sans-serif;font-weight:600;text-transform:uppercase;font-size:clamp(34px,4.2vw,64px);line-height:.95;display:block}
+  .rlist .for{display:block;margin-top:10px;font-size:15px;color:var(--mute)}
+  .rlist a{display:inline-block;margin-top:16px;font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--text);text-decoration:none;border-bottom:1px solid var(--faint);padding-bottom:3px}
+  .rarrow{color:var(--clay);height:24px}
+  .rarrow svg{width:100%;height:24px;display:block}
+  .phone{position:relative;display:block;width:min(340px,32vw);aspect-ratio:9/16;border-radius:26px;overflow:hidden;background:#000;box-shadow:0 30px 60px rgba(45,42,38,.22)}
+  .phone video{width:100%;height:100%;object-fit:cover;display:block}
+  .phone .tap{position:absolute;left:50%;bottom:16px;transform:translateX(-50%);white-space:nowrap;font-size:10px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:#fff;background:rgba(0,0,0,.35);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);padding:7px 12px;border-radius:99px}
+  @media(max-width:900px){.reel{grid-template-columns:1fr;gap:14px;justify-items:center}.rlist{min-height:150px;width:100%}.rlist li{text-align:center}.rarrow{width:24px;height:56px}.rarrow svg{transform:rotate(90deg);width:56px;height:24px;transform-origin:center;margin:16px -16px}.phone{width:min(300px,72vw)}}
   .vcap{margin-top:14px;font-size:10.5px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--mute)}
 
   /* rates */
@@ -291,28 +305,15 @@
   </div>
 </section>
 
-<!-- 04 the team and the proof film -->
-<section class="slide" id="film">
-  <div class="inner split">
-    <div>
-      <div class="eyebrow r">How we work</div>
-      <h2 class="r d1">We come <span class="it">with a team.</span></h2>
-      <p class="line r d2">I work with a team of filmmakers and aerial camera flyers, and a network of athletes and creators, so you get a produced film as well as my audience. When The North Face x SKIMS came out, it felt like it was made for the kind of days I already live, so I'd love to bring this approach to SKIMS.</p>
-    </div>
-    <div class="r d2">
-      <div class="video"><video src="video/insta360-x5.mp4" poster="video/insta360-x5-poster.jpg" controls playsinline preload="metadata" controlslist="nodownload" title="Insta360 X5 global launch"></video></div>
-      <p class="vcap">Featured creator, Insta360 X5 global launch</p>
-    </div>
-  </div>
-</section>
-
-
-<!-- 04b brand proof -->
-<section class="slide" id="proof">
+<!-- 04 past work showreel -->
+<section class="slide" id="work">
   <div class="inner">
-    <div class="eyebrow r">Past brand work</div>
-    <h2 class="r d1">Over 10 million views <span class="it">for DJI alone.</span></h2>
-    <div class="ptiles r d2"><a class="pt" href="https://www.instagram.com/reel/DY2DdquhTQr/" target="_blank" rel="noopener"><img src="img/proof/fanatics.jpg" alt="Fanatics Collect: Everest skydive" loading="lazy"><span class="pb">Fanatics Collect</span><b>2.47M</b><span class="pn">Everest skydive</span></a><a class="pt" href="https://www.instagram.com/reel/DYQCYeyBk_n/" target="_blank" rel="noopener"><img src="img/proof/nano-review.jpg" alt="DJI Osmo Nano: The review" loading="lazy"><span class="pb">DJI Osmo Nano</span><b>2.22M</b><span class="pn">The review</span></a><a class="pt" href="https://www.instagram.com/reel/Da71or-R6tS/" target="_blank" rel="noopener"><img src="img/proof/balloon.jpg" alt="DJI Osmo 360: Hot air balloon" loading="lazy"><span class="pb">DJI Osmo 360</span><b>2.04M</b><span class="pn">Hot air balloon</span></a><a class="pt" href="https://www.instagram.com/reel/DWip4RugQOh/" target="_blank" rel="noopener"><img src="img/proof/dunes.jpg" alt="DJI Osmo Nano: Into the dunes" loading="lazy"><span class="pb">DJI Osmo Nano</span><b>1.78M</b><span class="pn">Into the dunes</span></a><a class="pt" href="https://www.instagram.com/reel/DW9r57DEdpt/" target="_blank" rel="noopener"><img src="img/proof/motorbike.jpg" alt="DJI Osmo Nano: Sunset ride" loading="lazy"><span class="pb">DJI Osmo Nano</span><b>1.72M</b><span class="pn">Sunset ride</span></a><a class="pt" href="https://www.instagram.com/reel/DbLmXvlRmc3/" target="_blank" rel="noopener"><img src="img/proof/helijump.jpg" alt="DJI Osmo 360: Helicopter jump" loading="lazy"><span class="pb">DJI Osmo 360</span><b>1.06M</b><span class="pn">Helicopter jump</span></a><a class="pt" href="https://www.instagram.com/reel/DZtYmTTt-Zl/" target="_blank" rel="noopener"><img src="img/proof/paratrike.jpg" alt="DJI Osmo 360: Para trike" loading="lazy"><span class="pb">DJI Osmo 360</span><b>866K</b><span class="pn">Para trike</span></a></div>
+    <div class="eyebrow r">Past work</div>
+    <div class="reel r d1">
+      <ol class="rlist"><li data-i="0"><b><span class="pin"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z" fill="currentColor"/></svg></span>Everest, Nepal</b><span class="for">campaign for Fanatics</span><a href="https://www.instagram.com/reel/DY2DdquhTQr/" target="_blank" rel="noopener">Watch full video</a></li><li data-i="1"><b><span class="pin"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z" fill="currentColor"/></svg></span>Boituva, Brazil</b><span class="for">campaign for DJI</span><a href="https://www.instagram.com/reel/DYQCYeyBk_n/" target="_blank" rel="noopener">Watch full video</a></li><li data-i="2"><b><span class="pin"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z" fill="currentColor"/></svg></span>Hot air balloon jump</b><span class="for">campaign for DJI</span><a href="https://www.instagram.com/reel/Da71or-R6tS/" target="_blank" rel="noopener">Watch full video</a></li><li data-i="3"><b><span class="pin"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z" fill="currentColor"/></svg></span>Cape Town, South Africa</b><span class="for">campaign for DJI</span><a href="https://www.instagram.com/reel/DWip4RugQOh/" target="_blank" rel="noopener">Watch full video</a></li><li data-i="4"><b><span class="pin"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z" fill="currentColor"/></svg></span>Chapman's Peak, South Africa</b><span class="for">campaign for DJI</span><a href="https://www.instagram.com/reel/DW9r57DEdpt/" target="_blank" rel="noopener">Watch full video</a></li><li data-i="5"><b><span class="pin"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z" fill="currentColor"/></svg></span>Helicopter jump, Brazil</b><span class="for">campaign for DJI</span><a href="https://www.instagram.com/reel/DbLmXvlRmc3/" target="_blank" rel="noopener">Watch full video</a></li><li data-i="6"><b><span class="pin"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z" fill="currentColor"/></svg></span>Para trike jump</b><span class="for">campaign for DJI</span><a href="https://www.instagram.com/reel/DZtYmTTt-Zl/" target="_blank" rel="noopener">Watch full video</a></li></ol>
+      <div class="rarrow" aria-hidden="true"><svg viewBox="0 0 120 24" preserveAspectRatio="none"><path d="M2 12 H110 M100 4 L112 12 L100 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+      <a class="phone" id="phone" href="https://www.instagram.com/reel/DY2DdquhTQr/" target="_blank" rel="noopener" aria-label="Watch the full video"><video id="sreel" src="video/showreel.mp4" poster="video/showreel-poster.jpg" muted autoplay loop playsinline preload="auto"></video><span class="tap">Tap to watch full video</span></a>
+    </div>
   </div>
 </section>
 
@@ -520,6 +521,15 @@
   ['vendor/gsap.min.js','vendor/ScrollTrigger.min.js'].reduce(function(prev,src){
     return prev.then(function(){return new Promise(function(res){var s=document.createElement('script');s.src=src;s.onload=res;s.onerror=res;document.head.appendChild(s)})});
   },Promise.resolve()).then(boot);
+})();
+</script>
+
+<script>
+(function(){var v=document.getElementById('sreel'),ph=document.getElementById('phone');if(!v)return;
+var L=[].slice.call(document.querySelectorAll('.rlist li')),seg=2.5,cur=-1;
+function tick(){var i=Math.min(L.length-1,Math.floor((v.currentTime||0)/seg));if(i!==cur){cur=i;L.forEach(function(l,k){l.classList.toggle('on',k===i)});ph.href=L[i].querySelector('a').href}requestAnimationFrame(tick)}
+L[0].classList.add('on');tick();
+var io=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting){v.play().catch(function(){})}else{v.pause()}})},{threshold:.3});io.observe(v);
 })();
 </script>
 </body>
