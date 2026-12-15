@@ -154,6 +154,28 @@
   .hreel .rlist .for::after{content:"";display:inline-block;width:56px;height:1px;background:rgba(255,255,255,.8);vertical-align:middle;margin-left:12px}
   .hreel .rlist a{display:inline-block;margin-top:14px;font-size:10px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:#fff;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.5);padding-bottom:3px}
   @media(max-width:900px){.hvid{border-radius:12px}.hvid .tap{font-size:8px;padding:5px 10px;bottom:10px}.hvid::after{display:none}.hreel .rlist{position:relative;left:auto;width:auto;min-height:120px;margin-top:18px}.hreel .rlist li{color:var(--text);text-align:center}.hreel .rlist b{text-shadow:none;font-size:30px}.hreel .rlist .pin{color:var(--clay)}.hreel .rlist .for{color:var(--mute)}.hreel .rlist .for::after{display:none}.hreel .rlist a{color:var(--text);border-color:var(--faint)}}
+  #work{display:block;padding:110px 0 120px;overflow:hidden}
+  #work .inner{position:relative;padding-left:32px;padding-right:32px}
+  .wfilm{position:relative;display:block;color:inherit;text-decoration:none;margin:0 0 110px}
+  .wtype{position:absolute;left:50%;top:50%;transform:translate(calc(-50% + var(--tx,0px)),-50%);white-space:nowrap;font-family:"Barlow Condensed",Inter,sans-serif;font-weight:600;text-transform:uppercase;font-size:clamp(90px,15vw,260px);line-height:.85;letter-spacing:-.01em;color:var(--text);opacity:.07;pointer-events:none;z-index:0}
+  .wtype span{margin-right:.4em}
+  .wframe{position:relative;z-index:1;width:100%;aspect-ratio:16/9;border-radius:6px;overflow:hidden;background:#111;transform:scale(var(--sc,.82));transition:transform .1s linear;box-shadow:0 30px 70px rgba(45,42,38,.16)}
+  .wframe video,.wv video{width:100%;height:100%;object-fit:cover;display:block}
+  .wplay{position:absolute;left:18px;bottom:16px;font-size:10px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:#fff;background:rgba(0,0,0,.32);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);padding:8px 13px;border-radius:99px;opacity:0;transform:translateY(6px);transition:opacity .3s cubic-bezier(.16,1,.3,1),transform .3s cubic-bezier(.16,1,.3,1)}
+  .wfilm:hover .wplay,.wreel:hover .wplay,.wfilm.live .wplay{opacity:1;transform:none}
+  .wcap{position:relative;z-index:1;display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin-top:18px;border-top:1px solid var(--faint);padding-top:14px}
+  .wcap b{font-family:"Barlow Condensed",Inter,sans-serif;font-weight:600;text-transform:uppercase;font-size:clamp(24px,2.4vw,36px);letter-spacing:.01em}
+  .wcap span{font-size:14px;color:var(--mute)}
+  .wrow-head{display:flex;align-items:end;justify-content:space-between;margin:0 0 22px}
+  .wrow-head h3{font-family:"Barlow Condensed",Inter,sans-serif;font-weight:600;text-transform:uppercase;font-size:clamp(28px,3vw,44px);margin:0;line-height:1}
+  .wnav{display:flex;gap:8px}.wnav button{width:42px;height:42px;border-radius:50%;border:1px solid var(--faint);background:transparent;color:var(--text);font-size:16px;cursor:pointer;transition:background .2s,border-color .2s}.wnav button:hover{border-color:var(--text);background:rgba(45,42,38,.04)}
+  .wrow{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 max(32px,calc((100vw - 1180px)/2)) 10px;scrollbar-width:none;-webkit-overflow-scrolling:touch;scroll-padding-inline:max(32px,calc((100vw - 1180px)/2))}
+  .wrow::-webkit-scrollbar{display:none}
+  .wreel{flex:0 0 clamp(200px,21vw,290px);scroll-snap-align:start;color:inherit;text-decoration:none}
+  .wv{position:relative;aspect-ratio:9/16;border-radius:6px;overflow:hidden;background:#111;margin-bottom:12px;transition:transform .5s cubic-bezier(.16,1,.3,1)}
+  .wreel:hover .wv{transform:translateY(-4px)}
+  .wreel b{display:block;font-size:13px;font-weight:600}.wreel span{display:block;font-size:13px;color:var(--mute);margin-top:2px}
+  @media(max-width:900px){#work{padding:80px 0 90px}#work .inner{padding-left:20px;padding-right:20px}.wfilm{margin-bottom:70px}.wframe{border-radius:4px}.wcap{flex-direction:column;gap:4px}.wrow{padding:0 20px 10px;gap:12px;scroll-padding-inline:20px}.wreel{flex-basis:62vw}.wnav{display:none}.wplay{opacity:1;transform:none;left:10px;bottom:10px;font-size:9px;padding:6px 10px}}
   .vcap{margin-top:14px;font-size:10.5px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--mute)}
 
   /* rates */
@@ -319,15 +341,18 @@
   </div>
 </section>
 
-<!-- 04 past work showreel -->
+<!-- 04 past work -->
 <section class="slide" id="work">
   <div class="inner">
     <div class="eyebrow r">Past work</div>
-    <div class="hreel r d1">
-      <a class="hvid" id="phone" href="https://www.instagram.com/reel/DY2DdquhTQr/" target="_blank" rel="noopener" aria-label="Watch the full video"><video id="sreel" src="video/showreel-h.mp4" poster="video/showreel-h-poster.jpg" muted autoplay loop playsinline preload="auto"></video><span class="tap">Tap to watch full video</span></a>
-      <ol class="rlist"><li data-i="0"><b><span class="pin"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z" fill="currentColor"/></svg></span>Everest, Nepal</b><span class="for">campaign for Fanatics</span><a href="https://www.instagram.com/reel/DY2DdquhTQr/" target="_blank" rel="noopener">Watch full video</a></li><li data-i="1"><b><span class="pin"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z" fill="currentColor"/></svg></span>Boituva, Brazil</b><span class="for">campaign for DJI</span><a href="https://www.instagram.com/reel/DYQCYeyBk_n/" target="_blank" rel="noopener">Watch full video</a></li><li data-i="2"><b><span class="pin"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z" fill="currentColor"/></svg></span>Hot air balloon jump</b><span class="for">campaign for DJI</span><a href="https://www.instagram.com/reel/Da71or-R6tS/" target="_blank" rel="noopener">Watch full video</a></li><li data-i="3"><b><span class="pin"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z" fill="currentColor"/></svg></span>Cape Town, South Africa</b><span class="for">campaign for DJI</span><a href="https://www.instagram.com/reel/DWip4RugQOh/" target="_blank" rel="noopener">Watch full video</a></li><li data-i="4"><b><span class="pin"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z" fill="currentColor"/></svg></span>Chapman's Peak, South Africa</b><span class="for">campaign for DJI</span><a href="https://www.instagram.com/reel/DW9r57DEdpt/" target="_blank" rel="noopener">Watch full video</a></li><li data-i="5"><b><span class="pin"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z" fill="currentColor"/></svg></span>Helicopter jump, Brazil</b><span class="for">campaign for DJI</span><a href="https://www.instagram.com/reel/DbLmXvlRmc3/" target="_blank" rel="noopener">Watch full video</a></li><li data-i="6"><b><span class="pin"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z" fill="currentColor"/></svg></span>Para trike jump</b><span class="for">campaign for DJI</span><a href="https://www.instagram.com/reel/DZtYmTTt-Zl/" target="_blank" rel="noopener">Watch full video</a></li></ol>
-    </div>
+    <a class="wfilm" href="https://www.youtube.com/watch?v=jVBkveEChrw" target="_blank" rel="noopener"><div class="wtype" aria-hidden="true"><span>Insta360 X5</span><span>Insta360 X5</span></div>
+      <div class="wframe"><video data-src="video/work/x5.mp4" poster="video/work/x5.jpg" muted loop playsinline preload="none"></video><span class="wplay">Watch the film</span></div>
+      <div class="wcap"><b>Insta360 X5</b><span>Featured creator, global launch</span></div></a><a class="wfilm" href="https://www.youtube.com/watch?v=NLkqJbgr8SA" target="_blank" rel="noopener"><div class="wtype" aria-hidden="true"><span>Tourism Board of Jordan</span><span>Tourism Board of Jordan</span></div>
+      <div class="wframe"><video data-src="video/work/jordan.mp4" poster="video/work/jordan.jpg" muted loop playsinline preload="none"></video><span class="wplay">Watch the film</span></div>
+      <div class="wcap"><b>Tourism Board of Jordan</b><span>Brand film, Kingdom of Time</span></div></a>
+    <div class="wrow-head"><h3>Campaigns</h3><div class="wnav"><button type="button" class="wprev" aria-label="Previous">&larr;</button><button type="button" class="wnext" aria-label="Next">&rarr;</button></div></div>
   </div>
+  <div class="wrow" id="wrow"><a class="wreel" href="https://www.instagram.com/reel/DY2DdquhTQr/" target="_blank" rel="noopener"><div class="wv"><video data-src="video/work/DY2DdquhTQr.mp4" poster="video/work/DY2DdquhTQr.jpg" muted loop playsinline preload="none"></video><span class="wplay">Watch</span></div><b>Fanatics Collect</b><span>Everest, Nepal</span></a><a class="wreel" href="https://www.instagram.com/reel/DYQCYeyBk_n/" target="_blank" rel="noopener"><div class="wv"><video data-src="video/work/DYQCYeyBk_n.mp4" poster="video/work/DYQCYeyBk_n.jpg" muted loop playsinline preload="none"></video><span class="wplay">Watch</span></div><b>DJI Osmo Nano</b><span>Boituva, Brazil</span></a><a class="wreel" href="https://www.instagram.com/reel/Da71or-R6tS/" target="_blank" rel="noopener"><div class="wv"><video data-src="video/work/Da71or-R6tS.mp4" poster="video/work/Da71or-R6tS.jpg" muted loop playsinline preload="none"></video><span class="wplay">Watch</span></div><b>DJI Osmo 360</b><span>Hot air balloon jump</span></a><a class="wreel" href="https://www.instagram.com/reel/Dg0foZJN0ew/" target="_blank" rel="noopener"><div class="wv"><video data-src="video/work/Dg0foZJN0ew.mp4" poster="video/work/Dg0foZJN0ew.jpg" muted loop playsinline preload="none"></video><span class="wplay">Watch</span></div><b>Roamless eSIM</b><span>Cape Town, South Africa</span></a><a class="wreel" href="https://www.instagram.com/reel/DWip4RugQOh/" target="_blank" rel="noopener"><div class="wv"><video data-src="video/work/DWip4RugQOh.mp4" poster="video/work/DWip4RugQOh.jpg" muted loop playsinline preload="none"></video><span class="wplay">Watch</span></div><b>DJI Osmo Nano</b><span>Dunes, South Africa</span></a><a class="wreel" href="https://www.instagram.com/reel/DW9r57DEdpt/" target="_blank" rel="noopener"><div class="wv"><video data-src="video/work/DW9r57DEdpt.mp4" poster="video/work/DW9r57DEdpt.jpg" muted loop playsinline preload="none"></video><span class="wplay">Watch</span></div><b>DJI Osmo Nano</b><span>Chapman's Peak, South Africa</span></a><a class="wreel" href="https://www.instagram.com/reel/DbLmXvlRmc3/" target="_blank" rel="noopener"><div class="wv"><video data-src="video/work/DbLmXvlRmc3.mp4" poster="video/work/DbLmXvlRmc3.jpg" muted loop playsinline preload="none"></video><span class="wplay">Watch</span></div><b>DJI Osmo 360</b><span>Helicopter jump, Brazil</span></a><a class="wreel" href="https://www.instagram.com/reel/DZtYmTTt-Zl/" target="_blank" rel="noopener"><div class="wv"><video data-src="video/work/DZtYmTTt-Zl.mp4" poster="video/work/DZtYmTTt-Zl.jpg" muted loop playsinline preload="none"></video><span class="wplay">Watch</span></div><b>DJI Osmo 360</b><span>Para trike over the ocean</span></a><a class="wreel" href="https://www.instagram.com/reel/DJ9ZCEatFf_/" target="_blank" rel="noopener"><div class="wv"><video data-src="video/work/DJ9ZCEatFf_.mp4" poster="video/work/DJ9ZCEatFf_.jpg" muted loop playsinline preload="none"></video><span class="wplay">Watch</span></div><b>Insta360 X5</b><span>Global launch</span></a><a class="wreel" href="https://www.instagram.com/reel/DJHgYgyq8-f/" target="_blank" rel="noopener"><div class="wv"><video data-src="video/work/DJHgYgyq8-f.mp4" poster="video/work/DJHgYgyq8-f.jpg" muted loop playsinline preload="none"></video><span class="wplay">Watch</span></div><b>Insta360 X5</b><span>The Alps</span></a><a class="wreel" href="https://www.instagram.com/reel/DPeMnV5im21/" target="_blank" rel="noopener"><div class="wv"><video data-src="video/work/DPeMnV5im21.mp4" poster="video/work/DPeMnV5im21.jpg" muted loop playsinline preload="none"></video><span class="wplay">Watch</span></div><b>Alpacas of Montana</b><span>The Canadian Rockies</span></a></div>
 </section>
 
 <!-- 05 to 07 three ideas -->
@@ -537,12 +562,18 @@
 })();
 </script>
 
+
 <script>
-(function(){var v=document.getElementById('sreel'),ph=document.getElementById('phone');if(!v)return;
-var L=[].slice.call(document.querySelectorAll('.rlist li')),seg=2.5,cur=-1;
-function tick(){var i=Math.min(L.length-1,Math.floor((v.currentTime||0)/seg));if(i!==cur){cur=i;L.forEach(function(l,k){l.classList.toggle('on',k===i)});ph.href=L[i].querySelector('a').href}requestAnimationFrame(tick)}
-L[0].classList.add('on');tick();
-var io=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting){v.play().catch(function(){})}else{v.pause()}})},{threshold:.3});io.observe(v);
+(function(){
+var vids=[].slice.call(document.querySelectorAll('#work video'));
+function load(v){if(!v.src&&v.dataset.src){v.src=v.dataset.src}}
+var io=new IntersectionObserver(function(es){es.forEach(function(e){var v=e.target;if(e.isIntersecting&&e.intersectionRatio>=.55){load(v);v.play().catch(function(){});var f=v.closest('.wfilm');if(f)f.classList.add('live')}else{v.pause();var f=v.closest('.wfilm');if(f)f.classList.remove('live')}})},{threshold:[0,.55,1]});
+vids.forEach(function(v){io.observe(v)});
+var films=[].slice.call(document.querySelectorAll('.wfilm')),red=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function tick(){var h=innerHeight;films.forEach(function(f,i){var r=f.getBoundingClientRect(),p=Math.min(1,Math.max(0,(h-r.top)/(h*.9)));
+ if(!red){f.querySelector('.wframe').style.setProperty('--sc',(.82+.18*p).toFixed(4));f.querySelector('.wtype').style.setProperty('--tx',((i%2?-1:1)*(1-p)*260).toFixed(1)+'px')}});requestAnimationFrame(tick)}tick();
+var row=document.getElementById('wrow');function step(d){var c=row.querySelector('.wreel');row.scrollBy({left:d*(c.offsetWidth+18)*2,behavior:'smooth'})}
+document.querySelector('.wprev').onclick=function(){step(-1)};document.querySelector('.wnext').onclick=function(){step(1)};
 })();
 </script>
 </body>
